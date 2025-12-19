@@ -141,13 +141,7 @@ npm run typecheck
 
 ## Permissions
 
-This extension requires the following permissions:
-
-- **activeTab**: Access the current tab to detect selected issues
-- **storage**: Store clone job state and user preferences
-- **scripting**: Execute scripts to detect selected issues and automate cloning
-- **tabs**: Create and manage tabs for the clone process
-- **Host permission** (`*.atlassian.net`): Access Jira pages to perform cloning
+This extension the user's session to perform issue clonning. If the user can clone, the tool can do it for you automatically.
 
 ## Known Limitations
 
